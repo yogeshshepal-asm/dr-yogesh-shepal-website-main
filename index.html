@@ -1,0 +1,1378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Yogesh Shepal | Associate Professor | ASM Pune | SPPU Notes & Research</title>
+  
+  <!-- External Stylesheets -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="canonical" href="https://dryogeshshepal.in">
+  <!-- Meta Tags -->
+  <meta name="description" content="Official personal website of Dr. Yogesh Shepal, Associate Professor at ASM NEXTGEN Technical Campus. Explore his research, projects, teaching materials for SPPU, and C programming blog.">
+  <meta name="keywords" content="Dr. Yogesh Shepal, ASM NEXTGEN, Associate Professor,sppu, SPPU 2024 pattern first year engineering Notes, 2024 pattern PPS notes,2024 pattern FPL notes,C Programming, teaching, research, AI, deep learning, resume, projects, blog, programming notes, FPL, computer science, Pune">
+  <meta name="author" content="Dr. Yogesh Shepal">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-K7JZG3T7XW"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-K7JZG3T7XW');
+</script>
+  <script>
+(function () {
+  var host = window.location.hostname;
+
+  // Redirect ANY onrender domain safely
+  if (host.includes("onrender.com")) {
+    window.location.replace("https://dryogeshshepal.in" + window.location.pathname + window.location.search);
+  }
+})();
+</script>
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Dr. Yogesh Shepal | Associate Professor & Researcher">
+  <meta property="og:description" content="Official personal website of Dr. Yogesh Shepal, Associate Professor at ASM NEXTGEN Technical Campus. Explore his research, projects, teaching materials for SPPU, and C programming blog.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dryogeshshepal.in">
+   <meta property="og:image" content="https://dryogeshshepal.in/yogesh-shepal.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Dr. Yogesh Shepal",
+  "url": "https://dryogeshshepal.in",
+  "sameAs": [
+    "https://www.linkedin.com/in/dr-yogesh-shepal-aa0a493a6",
+    "https://www.facebook.com/shepalyogesh",
+    "https://www.instagram.com/dr.yogeshshepal"
+  ],
+  "jobTitle": "Associate Professor",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "ASM NEXTGEN Technical Campus"
+  }
+}
+</script>
+</head>
+<body>
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <button class="sidebar-toggle" aria-label="Toggle navigation">&#9776;</button>
+    <div class="sidebar-header">
+      <img src="yogesh-shepal.jpg" alt="Dr. Yogesh Shepal" class="sidebar-img" />
+      <h2>Dr. Yogesh Shepal</h2>
+      <p>Associate Professor</p>
+      <!-- Dark Mode Toggle -->
+      <button id="darkModeToggle" style="margin:8px 0;padding:8px 16px;border-radius:6px;border:none;background:#222;color:#fff;cursor:pointer;">Toggle Dark Mode</button>
+    </div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#resume">Resume</a>
+      <a href="#projects">Projects</a>
+      <a href="#research">Publications</a>
+      <a href="#blog">Blog</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#tools">Learning Tools</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+
+  <div class="sidebar-overlay"></div>
+
+  <!-- Main Content -->
+  <div class="main-content">
+    <!-- Back to Top Button -->
+    <button id="backToTop" style="display:none;position:fixed;bottom:30px;right:30px;z-index:1000;background:#007bff;color:#fff;border:none;border-radius:50%;width:48px;height:48px;font-size:2rem;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,0.2);">&#8679;</button>
+
+    <!-- Image Slider -->
+    <div class="slider-container">
+      <div class="slider">
+        <img src="slider1.jpg" alt="Slide 1" class="slide">
+        <img src="slider2.jpg" alt="Slide 2" class="slide">
+        <img src="slider3.jpg" alt="Slide 3" class="slide">
+        <img src="slider4.jpg" alt="Slide 4" class="slide">
+        <img src="slider5.jpg" alt="Slide 5" class="slide">
+        <img src="slider6.jpg" alt="Slide 6" class="slide">
+        <img src="slider7.jpg" alt="Slide 7" class="slide">
+        <img src="slider8.jpg" alt="Slide 8" class="slide">
+        <img src="slider9.jpg" alt="Slide 9" class="slide">
+        <img src="slider10.jpg" alt="Slide 10" class="slide">
+        <img src="slider11.jpg" alt="Slide 11" class="slide">
+      </div>
+      <button class="prev" onclick="prevSlide()">&#10094;</button>
+      <button class="next" onclick="nextSlide()">&#10095;</button>
+      <div class="slider-dots"></div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="about animate-on-scroll">
+      <div style="text-align:center;">
+        <img src="yogesh-shepal.jpg" alt="Dr. Yogesh Shepal" class="animate-scale" />
+        <p class="typewriter animate-on-scroll" id="typewriter"><span class="typewriter-text"></span></p>
+      </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" class="resume animate-slide-left">
+      <h2>Resume / CV</h2>
+      <p>You can download my full CV below:</p>
+     <a href="Resume.pdf" download onclick="gtag('event', 'resume_download', {
+  file_name: 'Resume.pdf'
+});">
+  📄 Download Resume
+</a>
+    </section>
+
+    <!-- Timeline Section -->
+    <section id="timeline" class="animate-on-scroll">
+      <h2>🚀 Career Journey</h2>
+      <div class="timeline">
+        <div class="timeline-item timeline-left">
+          <div class="timeline-content">
+            <div class="timeline-year"><span class="timeline-duration">0 Years</span> Aug 2025 - Present</div>
+            <div class="timeline-title">Associate Professor</div>
+            <div class="timeline-institution">ASM NEXTGEN Technical Campus, Pune</div>
+            <div class="timeline-description">Leading advanced courses in AI, Deep Learning, and C Programming. Mentoring students in cutting-edge technology research and development.</div>
+          </div>
+        </div>
+        <div class="timeline-item timeline-right">
+          <div class="timeline-content">
+            <div class="timeline-year"><span class="timeline-duration">2.5 Years</span> Dec 2022 - Jul 2025</div>
+            <div class="timeline-title">Assistant Professor</div>
+            <div class="timeline-institution">Nutan Maharashtra Institute of Engineering & Technology, Pune</div>
+            <div class="timeline-description">Information Technology Department. Specialized in programming fundamentals, data structures, and software engineering principles.</div>
+          </div>
+        </div>
+        <div class="timeline-item timeline-left">
+          <div class="timeline-content">
+            <div class="timeline-year"><span class="timeline-duration">6 Months</span> Jun 2022 - Dec 2022</div>
+            <div class="timeline-title">Assistant Professor</div>
+            <div class="timeline-institution">Sinhgad Institute of Technology, Lonavala</div>
+            <div class="timeline-description">Focused on Programming Fundamentals and Data Structures. Developed innovative teaching methodologies for complex programming concepts.</div>
+          </div>
+        </div>
+        <div class="timeline-item timeline-right">
+          <div class="timeline-content">
+            <div class="timeline-year"><span class="timeline-duration">10 Months</span> Jul 2021 - May 2022</div>
+            <div class="timeline-title">Assistant Professor</div>
+            <div class="timeline-institution">Dr. D. Y. Patil College of Engineering And Innovation, Pune</div>
+            <div class="timeline-description">Computer Engineering Department. Contributed to curriculum development and student project guidance in emerging technologies.</div>
+          </div>
+        </div>
+        <div class="timeline-item timeline-left">
+          <div class="timeline-content">
+            <div class="timeline-year"><span class="timeline-duration">2 Years</span> Apr 2019 - May 2021</div>
+            <div class="timeline-title">IT Manager</div>
+            <div class="timeline-institution">Pravara Rural Education Society, Ahilyanagar</div>
+            <div class="timeline-description">Managed comprehensive IT infrastructure and educational technology systems. Led digital transformation initiatives across multiple campuses.</div>
+          </div>
+        </div>
+        <div class="timeline-item timeline-right">
+          <div class="timeline-content">
+            <div class="timeline-year"><span class="timeline-duration">6+ Years</span> Dec 2012 - Apr 2019</div>
+            <div class="timeline-title">Assistant Professor</div>
+            <div class="timeline-institution">Shivajirao S. Jondhle College of Engineering & Technology</div>
+            <div class="timeline-description">Asangaon Shahapur. Extensive teaching experience in Computer Engineering. Built strong foundation in academic excellence and student mentorship.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="animate-on-scroll">
+      <h2>Projects</h2>
+      <p class="projects-intro">
+        Academic and software projects, including selected public repositories from
+        <a href="https://github.com/yogeshshepal-asm" target="_blank">GitHub</a>.
+      </p>
+      <div class="cards">
+        <div class="card animate-slide-left">
+          <div class="card-inner">
+            <div class="card-front">
+              <h3>Training & Placement Web App</h3>
+              <p>Web-based solution with predictive features for college T&P management.</p>
+            </div>
+            <div class="card-back">
+              <h4>🚀 Project Details</h4>
+              <p><strong>Tech Stack:</strong> React, Node.js, MongoDB</p>
+              <p><strong>Features:</strong> Predictive analytics, Student portal, Company dashboard</p>
+              <p><strong>Status:</strong> Completed & Deployed</p>
+            </div>
+          </div>
+        </div>
+        <div class="card animate-slide-right">
+          <div class="card-inner">
+            <div class="card-front">
+              <h3>Emotion-Based Music Player</h3>
+              <p>AI model detects emotion to recommend music.</p>
+            </div>
+            <div class="card-back">
+              <h4>🎵 Project Details</h4>
+              <p><strong>Tech Stack:</strong> Python, TensorFlow, Flask</p>
+              <p><strong>Features:</strong> Emotion detection, Music recommendation, Real-time analysis</p>
+              <p><strong>Status:</strong> Research Phase</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card animate-slide-left">
+          <div class="card-inner">
+            <div class="card-front">
+              <h3>Dr Yogesh Shepal Website</h3>
+              <p>Personal academic website featuring teaching materials, research highlights, publications, and interactive learning tools.</p>
+              <div class="project-links">
+                <a class="project-link" href="https://github.com/yogeshshepal-asm/dr-yogesh-shepal-website" target="_blank">GitHub Repo</a>
+              </div>
+            </div>
+            <div class="card-back">
+              <h4>GitHub Project</h4>
+              <p><strong>Repository:</strong> dr-yogesh-shepal-website</p>
+              <p><strong>Language:</strong> JavaScript</p>
+              <p><strong>Updated:</strong> Apr 2026</p>
+              <div class="project-links">
+                <a class="project-link" href="https://github.com/yogeshshepal-asm/dr-yogesh-shepal-website" target="_blank">Open Repo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card animate-slide-right">
+          <div class="card-inner">
+            <div class="card-front">
+              <h3>C-Professor-AI</h3>
+              <p>AI-powered assistant project focused on helping students learn and practice C programming concepts.</p>
+              <div class="project-links">
+                <a class="project-link" href="https://github.com/yogeshshepal-asm/C-Professor-AI" target="_blank">GitHub Repo</a>
+              </div>
+            </div>
+            <div class="card-back">
+              <h4>GitHub Project</h4>
+              <p><strong>Repository:</strong> C-Professor-AI</p>
+              <p><strong>Language:</strong> HTML</p>
+              <p><strong>Updated:</strong> Feb 2026</p>
+              <div class="project-links">
+                <a class="project-link" href="https://github.com/yogeshshepal-asm/C-Professor-AI" target="_blank">Open Repo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card animate-slide-left">
+          <div class="card-inner">
+            <div class="card-front">
+              <h3>ASM Nextgen Grievance Redressal</h3>
+              <p>Institution-focused grievance redressal portal published on GitHub with a live deployed frontend.</p>
+              <div class="project-links">
+                <a class="project-link" href="https://github.com/yogeshshepal-asm/asm-nextgen-grievance-redressal" target="_blank">GitHub Repo</a>
+                <a class="project-link secondary-link" href="https://asm-nextgen-grievance-redressal.vercel.app" target="_blank">Live Demo</a>
+              </div>
+            </div>
+            <div class="card-back">
+              <h4>GitHub Project</h4>
+              <p><strong>Repository:</strong> asm-nextgen-grievance-redressal</p>
+              <p><strong>Language:</strong> TypeScript</p>
+              <p><strong>Updated:</strong> Feb 2026</p>
+              <div class="project-links">
+                <a class="project-link" href="https://github.com/yogeshshepal-asm/asm-nextgen-grievance-redressal" target="_blank">Open Repo</a>
+                <a class="project-link secondary-link" href="https://asm-nextgen-grievance-redressal.vercel.app" target="_blank">Open Demo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card animate-slide-right">
+          <div class="card-inner">
+            <div class="card-front">
+              <h3>MIS</h3>
+              <p>Management information system repository published on GitHub for future application and workflow development.</p>
+              <div class="project-links">
+                <a class="project-link" href="https://github.com/yogeshshepal-asm/MIS" target="_blank">GitHub Repo</a>
+              </div>
+            </div>
+            <div class="card-back">
+              <h4>GitHub Project</h4>
+              <p><strong>Repository:</strong> MIS</p>
+              <p><strong>Language:</strong> Repository Initialized</p>
+              <p><strong>Updated:</strong> Feb 2026</p>
+              <div class="project-links">
+                <a class="project-link" href="https://github.com/yogeshshepal-asm/MIS" target="_blank">Open Repo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card animate-slide-left">
+          <div class="card-inner">
+            <div class="card-front">
+              <h3>Nextgen Redressal Engine</h3>
+              <p>Supporting repository for next-generation grievance redressal workflows and backend-oriented project setup.</p>
+              <div class="project-links">
+                <a class="project-link" href="https://github.com/yogeshshepal-asm/Nextgen-Redressal-Engine" target="_blank">GitHub Repo</a>
+              </div>
+            </div>
+            <div class="card-back">
+              <h4>GitHub Project</h4>
+              <p><strong>Repository:</strong> Nextgen-Redressal-Engine</p>
+              <p><strong>Language:</strong> Repository Initialized</p>
+              <p><strong>Updated:</strong> Feb 2026</p>
+              <div class="project-links">
+                <a class="project-link" href="https://github.com/yogeshshepal-asm/Nextgen-Redressal-Engine" target="_blank">Open Repo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research Section -->
+    <section id="research" class="animate-on-scroll">
+      <h2>📚 Research & Publications</h2>
+     <p style="margin-bottom: 16px;">
+  Indexed research profiles:
+  <a href="https://scholar.google.com/citations?user=kndMOOEAAAAJ&hl=en&oi=ao" 
+     target="_blank" 
+     style="color: var(--primary); font-weight: 600;">
+     Google Scholar
+  </a>
+  |
+  <a href="https://www.semanticscholar.org/author/Yogesh-R.-Shepal/2103060462" 
+     target="_blank" 
+     style="color: var(--primary); font-weight: 600;">
+     Semantic Scholar Profile 1
+  </a>
+  |
+  <a href="https://www.semanticscholar.org/author/Prof.-Yogesh-Shepal/2303370250" 
+     target="_blank" 
+     style="color: var(--primary); font-weight: 600;">
+     Semantic Scholar Profile 2
+  </a>
+</p>
+
+      <div class="paper-metrics" style="margin-bottom: 14px;">
+        <span class="metric">Semantic Scholar Profiles: 2</span>
+        <span class="metric">Verified Publications: 12</span>
+        <span class="metric">Verified Patents: 3</span>
+        <span class="metric">Verified Copyrights: 19</span>
+        <span class="metric">Latest Indexed Year: 2026</span>
+      </div>
+
+      <h3 class="research-subtitle">Verified Publications</h3>
+      <div class="research-grid">
+        <div class="research-paper animate-slide-left">
+          <div class="paper-year">2026</div>
+          <h4>Effectiveness of e-Learning Modules in Community-Based Tuberculosis Awareness Programs</h4>
+          <p class="paper-journal">Indian Journal of Tuberculosis</p>
+          <p class="paper-description">Indexed publication on community-based tuberculosis awareness through e-learning modules.</p>
+          <div class="paper-metrics">
+            <span class="metric">Semantic Scholar Profile 1</span>
+            <span class="metric">Latest Indexed Publication</span>
+          </div>
+        </div>
+
+        <div class="research-paper animate-slide-right">
+          <div class="paper-year">2024</div>
+          <h4>Mathematical Evaluation of Deep Learning Architecture with Feature Fusion for Cervical Cancer Detection Classification</h4>
+          <p class="paper-journal">Panamerican Mathematical Journal</p>
+          <p class="paper-description">Indexed publication on feature fusion and deep learning methods for cervical cancer detection.</p>
+          <div class="paper-metrics">
+            <span class="metric">Semantic Scholar Profile 1</span>
+            <span class="metric">Scopus Indexed</span>
+          </div>
+        </div>
+
+        <div class="research-paper animate-slide-left">
+          <div class="paper-year">2024</div>
+          <h4>Implementing AI Algorithms for Predicting Diabetes Risk in Patients Using Health Informatics Data</h4>
+          <p class="paper-journal">Frontiers in Health Informatics</p>
+          <p class="paper-description">Verified publication on AI-driven diabetes risk prediction using health informatics data.</p>
+          <div class="paper-metrics">
+            <span class="metric">Semantic Scholar Profile 1</span>
+            <span class="metric">Scopus Indexed</span>
+          </div>
+        </div>
+
+        <div class="research-paper animate-slide-right">
+          <div class="paper-year">2024</div>
+          <h4>Text Encryption With Authorized Deduplication In Cloud</h4>
+          <p class="paper-journal">International Journal of Creative Research Thoughts (IJCRT)</p>
+          <p class="paper-description">Publication on cloud security, encrypted storage, and authorized deduplication workflows.</p>
+          <div class="paper-metrics">
+            <span class="metric">Semantic Scholar Profile 2</span>
+            <span class="metric">IJCRT 2024</span>
+          </div>
+        </div>
+
+        <div class="research-paper animate-slide-left">
+          <div class="paper-year">2024</div>
+          <h4>Image And Text Encryption With Authorized Deduplication In Cloud</h4>
+          <p class="paper-journal">International Journal of Creative Research Thoughts (IJCRT)</p>
+          <p class="paper-description">Work centered on secure cloud storage with authorized deduplication for image and text data.</p>
+          <div class="paper-metrics">
+            <span class="metric">Semantic Scholar Profile 2</span>
+            <span class="metric">IJCRT 2024</span>
+          </div>
+        </div>
+
+        <div class="research-paper animate-slide-right">
+          <div class="paper-year">2024</div>
+          <h4>A Steganography Classification Based on Image,Video and Audio</h4>
+          <p class="paper-journal">International Journal of Creative Research Thoughts (IJCRT)</p>
+          <p class="paper-description">Publication focused on multimedia steganography across image, video, and audio data.</p>
+          <div class="paper-metrics">
+            <span class="metric">Semantic Scholar Profile 2</span>
+            <span class="metric">IJCRT 2024</span>
+          </div>
+        </div>
+
+        <div class="research-paper animate-slide-left">
+          <div class="paper-year">2024</div>
+          <h4>A Study Of Steganography Methods Based On Image,Video And Audio</h4>
+          <p class="paper-journal">International Journal of Creative Research Thoughts (IJCRT)</p>
+          <p class="paper-description">Study of steganography techniques for hidden communication in image, video, and audio media.</p>
+          <div class="paper-metrics">
+            <span class="metric">Semantic Scholar Profile 2</span>
+            <span class="metric">IJCRT 2024</span>
+          </div>
+        </div>
+
+        <div class="research-paper animate-slide-right">
+          <div class="paper-year">2024</div>
+          <h4>A Web Application For Training And Placement Cell With Predictive Features</h4>
+          <p class="paper-journal">International Journal of Creative Research Thoughts (IJCRT)</p>
+          <p class="paper-description">Placement management and predictive features platform publication from the institutional publication record.</p>
+          <div class="paper-metrics">
+            <span class="metric">Google Scholar / Institutional Record</span>
+            <span class="metric">IJCRT 2024</span>
+          </div>
+        </div>
+
+        <div class="research-paper animate-slide-left">
+          <div class="paper-year">2024</div>
+          <h4>Realtime Traffic Monitoring and Controlling System</h4>
+          <p class="paper-journal">Indian Journal of Technical Education</p>
+          <p class="paper-description">Publication on computer-vision-assisted traffic monitoring, counting, and control using image and video analysis.</p>
+          <div class="paper-metrics">
+            <span class="metric">Google Scholar / Public Listing</span>
+            <span class="metric">December 2024</span>
+          </div>
+        </div>
+
+        <div class="research-paper animate-slide-right">
+          <div class="paper-year">2024</div>
+          <h4>Modeling and Predicting Cyber Hacking Breaches</h4>
+          <p class="paper-journal">Indian Journal of Technical Education</p>
+          <p class="paper-description">Publication focused on SVM-based predictive modeling for cyber attack and breach analysis.</p>
+          <div class="paper-metrics">
+            <span class="metric">Google Scholar / Public Listing</span>
+            <span class="metric">December 2024</span>
+          </div>
+        </div>
+
+        <div class="research-paper animate-slide-left">
+          <div class="paper-year">2023</div>
+          <h4>A MACHINE LEARING BASED MUSIC PLAYER BY DETECTING EMOTIONS</h4>
+          <p class="paper-journal">International Research Journal of Modernization in Engineering Technology and Science (IRJMETS)</p>
+          <p class="paper-description">Paper on emotion detection and music recommendation using facial-expression analysis and convolutional neural networks.</p>
+          <div class="paper-metrics">
+            <span class="metric">Google Scholar / Public Listing</span>
+            <span class="metric">IRJMETS March 2023</span>
+          </div>
+        </div>
+
+        <div class="research-paper animate-slide-right">
+          <div class="paper-year">2014</div>
+          <h4>A Fast Clustering-Based Feature Subset Selection Algorithm for High Dimensional Data</h4>
+          <p class="paper-journal">International Journal of Research Studies in Science</p>
+          <p class="paper-description">Earlier publication in data mining and feature selection for high-dimensional datasets.</p>
+          <div class="paper-metrics">
+            <span class="metric">Semantic Scholar Profile 1</span>
+            <span class="metric">Co-authored with Ashraf Shaikh</span>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="research-subtitle">Verified Patents</h3>
+      <div class="ip-grid">
+        <div class="research-paper ip-card animate-slide-left">
+          <div class="paper-year">2024</div>
+          <h4>Ai Enhanced Daylight Pen : Seamless Writing For Day And Night</h4>
+          <p>Design No. <strong>409546-001</strong></p>
+          <div class="paper-metrics">
+            <span class="metric">Institutional Patent Record</span>
+            <span class="metric">09 May 2024</span>
+          </div>
+        </div>
+
+        <div class="research-paper ip-card animate-slide-right">
+          <div class="paper-year">2024</div>
+          <h4>INDUSTRIAL ROBOTICS CONTROL INTERFACE DISPLAY</h4>
+          <p>Design No. <strong>441132-001</strong></p>
+          <div class="paper-metrics">
+            <span class="metric">Institutional Patent Record</span>
+            <span class="metric">18 Dec 2024</span>
+          </div>
+        </div>
+
+        <div class="research-paper ip-card animate-slide-left">
+          <div class="paper-year">2024</div>
+          <h4>WEARABLE HEALTH MONITORING DEVICE</h4>
+          <p>Design No. <strong>441133-001</strong></p>
+          <div class="paper-metrics">
+            <span class="metric">Institutional Patent Record</span>
+            <span class="metric">18 Dec 2024</span>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="research-subtitle">Verified Copyrights</h3>
+      <div class="ip-grid">
+        <div class="research-paper ip-card animate-slide-left">
+          <div class="paper-year">2024</div>
+          <h4>Methodology For Word Embedding</h4>
+          <p>Diary No. <strong>8565/2024-CO/L</strong></p>
+          <div class="paper-metrics">
+            <span class="metric">19 Mar 2024</span>
+            <span class="metric">2023-24</span>
+          </div>
+        </div>
+
+        <div class="research-paper ip-card animate-slide-right">
+          <div class="paper-year">2024</div>
+          <h4>Complex Network Approach For Word Sense Disambiguation</h4>
+          <p>Diary No. <strong>8561/2024-CO/L</strong></p>
+          <div class="paper-metrics">
+            <span class="metric">19 Mar 2024</span>
+            <span class="metric">2023-24</span>
+          </div>
+        </div>
+
+        <div class="research-paper ip-card animate-slide-left">
+          <div class="paper-year">2024</div>
+          <h4>Adaptive Lexical Resource For Word Sense Disambiguation</h4>
+          <p>Diary No. <strong>8554/2024-CO/L</strong></p>
+          <div class="paper-metrics">
+            <span class="metric">19 Mar 2024</span>
+            <span class="metric">2023-24</span>
+          </div>
+        </div>
+
+        <div class="research-paper ip-card animate-slide-right">
+          <div class="paper-year">2024</div>
+          <h4>Adaptive Methodology For Single Sentence Word Sense Disambiguation</h4>
+          <p>Diary No. <strong>8552/2024-CO/L</strong></p>
+          <div class="paper-metrics">
+            <span class="metric">19 Mar 2024</span>
+            <span class="metric">2023-24</span>
+          </div>
+        </div>
+
+        <div class="research-paper ip-card animate-slide-left">
+          <div class="paper-year">2024</div>
+          <h4>Research Methodology: Word Sense Disambiguation</h4>
+          <p>Diary No. <strong>8537/2024-CO/L</strong></p>
+          <div class="paper-metrics">
+            <span class="metric">19 Mar 2024</span>
+            <span class="metric">2023-24</span>
+          </div>
+        </div>
+
+        <div class="research-paper ip-card animate-slide-right">
+          <div class="paper-year">2024</div>
+          <h4>A Novel Approach For Student Attendance Monitoring Using A Machine Learning Approach</h4>
+          <p>Diary No. <strong>L-154497/2024</strong></p>
+          <div class="paper-metrics">
+            <span class="metric">10 Aug 2024</span>
+            <span class="metric">2024-25</span>
+          </div>
+        </div>
+
+        <div class="research-paper ip-card animate-slide-left">
+          <div class="paper-year">2024</div>
+          <h4>A Novel Model For Detecting Deforestation Using Pattern Recognition</h4>
+          <p>Diary No. <strong>L-155070/2024</strong></p>
+          <div class="paper-metrics">
+            <span class="metric">10 Aug 2024</span>
+            <span class="metric">2024-25</span>
+          </div>
+        </div>
+
+        <div class="research-paper ip-card animate-slide-right">
+          <div class="paper-year">2024</div>
+          <h4>Adaptive Model For Road Accidents</h4>
+          <p>Diary No. <strong>L-154502/2024</strong></p>
+          <div class="paper-metrics">
+            <span class="metric">10 Aug 2024</span>
+            <span class="metric">2024-25</span>
+          </div>
+        </div>
+
+        <div class="research-paper ip-card animate-slide-left">
+          <div class="paper-year">2024</div>
+          <h4>An Adaptive Model For Imitation Learning In Robots</h4>
+          <p>Diary No. <strong>L-155415/2024</strong></p>
+          <div class="paper-metrics">
+            <span class="metric">10 Aug 2024</span>
+            <span class="metric">2024-25</span>
+          </div>
+        </div>
+
+        <div class="research-paper ip-card animate-slide-right">
+          <div class="paper-year">2024</div>
+          <h4>An Adaptive Model For Plant Leaf Disease Detection And Prediction Using Image Processing</h4>
+          <p>Diary No. <strong>L-155419/2024</strong></p>
+          <div class="paper-metrics">
+            <span class="metric">10 Aug 2024</span>
+            <span class="metric">2024-25</span>
+          </div>
+        </div>
+
+        <div class="research-paper ip-card animate-slide-left">
+          <div class="paper-year">2024</div>
+          <h4>An Adaptive Model For Students Mental Health Prediction Using Image Processing</h4>
+          <p>Diary No. <strong>L-155021/2024</strong></p>
+          <div class="paper-metrics">
+            <span class="metric">10 Aug 2024</span>
+            <span class="metric">2024-25</span>
+          </div>
+        </div>
+
+        <div class="research-paper ip-card animate-slide-right">
+          <div class="paper-year">2024</div>
+          <h4>Babies Problems Prediction Using Natural Language Processing</h4>
+          <p>Diary No. <strong>L-154500/2024</strong></p>
+          <div class="paper-metrics">
+            <span class="metric">10 Aug 2024</span>
+            <span class="metric">2024-25</span>
+          </div>
+        </div>
+
+        <div class="research-paper ip-card animate-slide-left">
+          <div class="paper-year">2024</div>
+          <h4>College Feedback System Report</h4>
+          <p>Diary No. <strong>L-154503/2024</strong></p>
+          <div class="paper-metrics">
+            <span class="metric">10 Aug 2024</span>
+            <span class="metric">2024-25</span>
+          </div>
+        </div>
+
+        <div class="research-paper ip-card animate-slide-right">
+          <div class="paper-year">2024</div>
+          <h4>Detecting Tomato Diseases Using Automation</h4>
+          <p>Diary No. <strong>L-155037/2024</strong></p>
+          <div class="paper-metrics">
+            <span class="metric">10 Aug 2024</span>
+            <span class="metric">2024-25</span>
+          </div>
+        </div>
+
+        <div class="research-paper ip-card animate-slide-left">
+          <div class="paper-year">2024</div>
+          <h4>Distributed Library System Design</h4>
+          <p>Diary No. <strong>L-155069/2024</strong></p>
+          <div class="paper-metrics">
+            <span class="metric">10 Aug 2024</span>
+            <span class="metric">2024-25</span>
+          </div>
+        </div>
+
+        <div class="research-paper ip-card animate-slide-right">
+          <div class="paper-year">2024</div>
+          <h4>Floor Mill Management System</h4>
+          <p>Diary No. <strong>L-154496/2024</strong></p>
+          <div class="paper-metrics">
+            <span class="metric">10 Aug 2024</span>
+            <span class="metric">2024-25</span>
+          </div>
+        </div>
+
+        <div class="research-paper ip-card animate-slide-left">
+          <div class="paper-year">2024</div>
+          <h4>Prediction Of Learners Sentiment Using Natural Language Processing</h4>
+          <p>Diary No. <strong>L-155418/2024</strong></p>
+          <div class="paper-metrics">
+            <span class="metric">10 Aug 2024</span>
+            <span class="metric">2024-25</span>
+          </div>
+        </div>
+
+        <div class="research-paper ip-card animate-slide-right">
+          <div class="paper-year">2024</div>
+          <h4>Smart Floor Dust Recognition System</h4>
+          <p>Diary No. <strong>L-155022/2024</strong></p>
+          <div class="paper-metrics">
+            <span class="metric">10 Aug 2024</span>
+            <span class="metric">2024-25</span>
+          </div>
+        </div>
+
+        <div class="research-paper ip-card animate-slide-left">
+          <div class="paper-year">2024</div>
+          <h4>Voice Based Email For Blind Person</h4>
+          <p>Diary No. <strong>L-155412/2024</strong></p>
+          <div class="paper-metrics">
+            <span class="metric">10 Aug 2024</span>
+            <span class="metric">2024-25</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="animate-on-scroll">
+      <h2>📝 Blog / Articles</h2>
+      
+      <div class="blog-grid">
+        <article class="blog-post animate-slide-left">
+          <div class="blog-date">Apr 2026</div>
+          <h3>Mini Projects That Build Real Skills: From Classroom Concepts to Portfolio Work</h3>
+          <div class="blog-excerpt">
+            <p>Mini projects are one of the fastest ways to convert theory into confidence. This article outlines how to select, plan, and complete projects that genuinely strengthen technical skills.</p>
+            <button class="read-more-btn" onclick="toggleArticle('article9')">Read More</button>
+          </div>
+          <div class="blog-content" id="article9" style="display: none;">
+            <h4>Why Mini Projects Work</h4>
+            <p>Mini projects create a bridge between concepts and execution. They force students to make design decisions, debug real issues, and present outcomes in a practical form.</p>
+
+            <h4>Good Project Ideas by Area</h4>
+            <p><strong>C Programming:</strong> Student record system, file-based inventory tool, or menu-driven banking simulation.</p>
+            <p><strong>Python:</strong> Attendance tracker, report card generator, quiz system, or automation scripts.</p>
+            <p><strong>Machine Learning:</strong> House price prediction, sentiment analysis, or image classification using a small curated dataset.</p>
+            <p><strong>Web Development:</strong> Placement portal, blog engine, lab management dashboard, or notes-sharing website.</p>
+
+            <h4>How to Plan a Mini Project</h4>
+            <p><strong>Define Scope:</strong> Keep the first version small and working. A complete basic project is better than an incomplete advanced one.</p>
+            <p><strong>Break Work Into Modules:</strong> Separate user interface, logic, storage, and testing so progress becomes measurable.</p>
+            <p><strong>Document Decisions:</strong> Record the problem statement, tools used, limitations, and future improvements.</p>
+
+            <h4>What Evaluators Notice</h4>
+            <ul>
+              <li>Clarity of problem statement</li>
+              <li>Working demonstration, not only slides</li>
+              <li>Code readability and modular design</li>
+              <li>Ability to explain choices and limitations</li>
+            </ul>
+
+            <h4>Turning Projects into Portfolio Strength</h4>
+            <p>Upload code to GitHub, write a short project summary, add screenshots, and mention the technologies used. Even small projects become valuable when they are well documented and clearly explained.</p>
+
+            <p><strong>Conclusion:</strong> Mini projects help students build confidence, improve interviews, and prepare for major projects. The key is to finish, reflect, and keep improving with each new version.</p>
+          </div>
+        </article>
+
+        <article class="blog-post animate-slide-right">
+          <div class="blog-date">Mar 2026</div>
+          <h3>Prompt Engineering for Students and Teachers: Getting Better Results from AI Tools</h3>
+          <div class="blog-excerpt">
+            <p>AI tools become far more useful when prompts are precise, structured, and goal-oriented. This article explains how students and educators can use prompting effectively and responsibly.</p>
+            <button class="read-more-btn" onclick="toggleArticle('article8')">Read More</button>
+          </div>
+          <div class="blog-content" id="article8" style="display: none;">
+            <h4>What Makes a Good Prompt?</h4>
+            <p>A good prompt gives context, defines the task clearly, sets output expectations, and avoids ambiguity. The better the instruction, the more useful and consistent the result.</p>
+
+            <h4>A Simple Prompt Framework</h4>
+            <p><strong>1. Role:</strong> Tell the AI what kind of assistant you want, such as tutor, reviewer, programmer, or summarizer.</p>
+            <p><strong>2. Task:</strong> Be explicit about what needs to be done: explain, compare, generate, improve, debug, or summarize.</p>
+            <p><strong>3. Context:</strong> Add the subject, audience level, constraints, or source material.</p>
+            <p><strong>4. Format:</strong> Specify whether the answer should be bullet points, code, table, paragraph, or step-by-step guidance.</p>
+
+            <h4>Examples in Education</h4>
+            <p><strong>For Students:</strong> "Explain recursion with a simple C example for first-year engineering students."</p>
+            <p><strong>For Teachers:</strong> "Create five short viva questions on Python functions with expected answers."</p>
+            <p><strong>For Researchers:</strong> "Summarize this abstract in clear academic language and list three possible extensions."</p>
+
+            <h4>Responsible Use of AI</h4>
+            <p>AI should support learning, not replace it. Students should verify facts, rewrite in their own understanding, and avoid submitting AI-generated content without review. Teachers should use AI to save time while still applying academic judgment.</p>
+
+            <h4>Best Practices</h4>
+            <ul>
+              <li>Ask follow-up questions instead of expecting one perfect answer</li>
+              <li>Provide examples to guide tone and structure</li>
+              <li>Verify technical, mathematical, and citation-heavy outputs</li>
+              <li>Use AI as a collaborator for brainstorming and refinement</li>
+            </ul>
+
+            <p><strong>Conclusion:</strong> Prompt engineering is becoming an important digital skill. Clear prompting saves time, improves learning outcomes, and makes AI tools much more practical in teaching and research.</p>
+          </div>
+        </article>
+
+        <article class="blog-post animate-slide-left">
+          <div class="blog-date">Feb 2026</div>
+          <h3>Data Structures for Smart Problem Solving: Lists, Trees, Graphs, and Beyond</h3>
+          <div class="blog-excerpt">
+            <p>A practical article on choosing the right data structure for the problem in hand. Learn how arrays, stacks, queues, trees, and graphs influence performance and design quality.</p>
+            <button class="read-more-btn" onclick="toggleArticle('article7')">Read More</button>
+          </div>
+          <div class="blog-content" id="article7" style="display: none;">
+            <h4>Why Data Structures Matter</h4>
+            <p>Data structures are not just theoretical concepts. They directly affect memory usage, runtime performance, and how easily a program can be maintained or extended.</p>
+
+            <h4>Core Structures Every Student Should Know</h4>
+            <p><strong>Arrays and Lists:</strong> Best when data is sequential and index-based access is important. They are simple, fast, and widely used in day-to-day programming.</p>
+            <p><strong>Stacks and Queues:</strong> Useful when order of processing matters. Stacks support backtracking and expression evaluation, while queues are ideal for scheduling and buffering.</p>
+            <p><strong>Trees:</strong> Suitable for hierarchical data such as file systems, menus, or search indexing. Binary search trees and heaps appear often in interview and academic problems.</p>
+            <p><strong>Graphs:</strong> Essential when relationships matter more than sequence. Social networks, route planning, dependency analysis, and recommendation systems all depend on graph thinking.</p>
+
+            <h4>How to Choose the Right One</h4>
+            <p>Start with the operations you perform most frequently. Ask whether you need fast insertion, quick lookup, ordered traversal, or relationship modeling. The answer usually points toward the appropriate structure.</p>
+
+            <h4>Common Mistakes</h4>
+            <ul>
+              <li>Using complex structures when a simple list is enough</li>
+              <li>Ignoring memory overhead while optimizing time complexity</li>
+              <li>Memorizing definitions without implementing them by hand</li>
+              <li>Not relating structures to real project use cases</li>
+            </ul>
+
+            <p><strong>Conclusion:</strong> Strong command over data structures improves coding confidence, academic performance, and system design ability. The best way to learn them is to implement and apply them repeatedly.</p>
+          </div>
+        </article>
+
+        <article class="blog-post animate-slide-right">
+          <div class="blog-date">Jan 2026</div>
+          <h3>General Problem Solving Concepts: A Systematic Approach to Complex Challenges</h3>
+          <div class="blog-excerpt">
+            <p>Master the art of problem-solving with systematic approaches, analytical thinking, and proven methodologies. Essential skills for programming, engineering, and life challenges.</p>
+            <button class="read-more-btn" onclick="toggleArticle('article4')">Read More</button>
+          </div>
+          <div class="blog-content" id="article4" style="display: none;">
+            <h4>Understanding Problem Solving</h4>
+            <p>Problem solving is a systematic process of identifying, analyzing, and resolving challenges. It's the foundation of programming, engineering, and critical thinking across all disciplines.</p>
+            
+            <h4>The Problem-Solving Framework</h4>
+            <p><strong>1. Problem Identification:</strong> Clearly define what needs to be solved. Ask "What exactly is the problem?" and "What are the constraints?"</p>
+            <p><strong>2. Analysis & Understanding:</strong> Break down complex problems into smaller, manageable components. Identify inputs, outputs, and relationships.</p>
+            <p><strong>3. Strategy Development:</strong> Choose appropriate problem-solving techniques - divide and conquer, pattern recognition, or algorithmic thinking.</p>
+            <p><strong>4. Implementation:</strong> Execute your solution systematically, testing each component as you build.</p>
+            <p><strong>5. Evaluation & Refinement:</strong> Test your solution thoroughly, identify edge cases, and optimize for efficiency.</p>
+            
+            <h4>Key Problem-Solving Techniques</h4>
+            <p><strong>Divide and Conquer:</strong> Break large problems into smaller sub-problems. Solve each part independently, then combine solutions.</p>
+            <p><strong>Pattern Recognition:</strong> Look for similarities with previously solved problems. Adapt existing solutions to new contexts.</p>
+            <p><strong>Abstraction:</strong> Focus on essential features while ignoring irrelevant details. Create models that capture the problem's core.</p>
+            <p><strong>Algorithmic Thinking:</strong> Design step-by-step procedures that can be followed systematically to reach a solution.</p>
+            
+            <h4>Problem-Solving in Programming</h4>
+            <p><strong>Pseudocode First:</strong> Write solution logic in plain language before coding. This helps clarify thinking and identify potential issues.</p>
+            <p><strong>Test-Driven Approach:</strong> Define expected outcomes before implementation. Create test cases that validate your solution works correctly.</p>
+            <p><strong>Iterative Refinement:</strong> Start with a basic working solution, then optimize for performance, readability, and maintainability.</p>
+            
+            <h4>Common Problem-Solving Pitfalls</h4>
+            <ul>
+              <li><strong>Jumping to Solutions:</strong> Resist the urge to code immediately. Spend time understanding the problem first.</li>
+              <li><strong>Overcomplicating:</strong> Simple solutions are often better. Don't add unnecessary complexity.</li>
+              <li><strong>Ignoring Edge Cases:</strong> Consider boundary conditions, empty inputs, and error scenarios.</li>
+              <li><strong>Not Testing Thoroughly:</strong> Test with various inputs, including extreme cases and invalid data.</li>
+            </ul>
+            
+            <h4>Developing Problem-Solving Skills</h4>
+            <p><strong>Practice Regularly:</strong> Solve coding challenges on platforms like LeetCode, HackerRank, or CodeChef. Start with easy problems and gradually increase difficulty.</p>
+            <p><strong>Learn from Others:</strong> Study different solution approaches. Understand why certain methods are more efficient or elegant.</p>
+            <p><strong>Document Your Process:</strong> Keep notes on problem-solving strategies that work well. Build your personal toolkit of techniques.</p>
+            
+            <h4>Real-World Applications</h4>
+            <p><strong>Software Development:</strong> Debugging code, optimizing algorithms, designing system architecture.</p>
+            <p><strong>Engineering:</strong> Designing efficient systems, troubleshooting failures, optimizing processes.</p>
+            <p><strong>Research:</strong> Formulating hypotheses, designing experiments, analyzing data patterns.</p>
+            
+            <p><strong>Conclusion:</strong> Problem-solving is a learnable skill that improves with practice. Master these fundamental concepts, and you'll approach any challenge with confidence and systematic thinking. Remember: every expert was once a beginner who never gave up.</p>
+          </div>
+        </article>
+
+        <article class="blog-post animate-slide-left">
+          <div class="blog-date">Jan 2026</div>
+          <h3>Basics of Python Programming: Your Gateway to Modern Development</h3>
+          <div class="blog-excerpt">
+            <p>Learn Python fundamentals with practical examples. Master syntax, data structures, functions, and object-oriented programming concepts essential for modern software development.</p>
+            <button class="read-more-btn" onclick="toggleArticle('article6')">Read More</button>
+          </div>
+          <div class="blog-content" id="article6" style="display: none;">
+            <h4>Why Python?</h4>
+            <p>Python is beginner-friendly, versatile, and widely used in web development, data science, AI, automation, and more. Its clean syntax makes it perfect for learning programming concepts.</p>
+            
+            <h4>Getting Started</h4>
+            <p><strong>Installation:</strong> Download Python from python.org or use online editors like Repl.it or Google Colab for immediate practice.</p>
+            <p><strong>Your First Program:</strong></p>
+            <pre><code>print("Hello, World!")
+name = input("Enter your name: ")
+print(f"Welcome to Python, {name}!")</code></pre>
+            
+            <h4>Core Data Types</h4>
+            <p><strong>Numbers:</strong> Integers (42), floats (3.14), and complex numbers (2+3j)</p>
+            <p><strong>Strings:</strong> Text data enclosed in quotes. Support slicing, formatting, and many built-in methods.</p>
+            <p><strong>Booleans:</strong> True/False values for logical operations and conditions.</p>
+            <pre><code># Examples
+age = 25
+name = "Python"
+is_student = True
+print(type(age))  # <class 'int'></code></pre>
+            
+            <h4>Data Structures</h4>
+            <p><strong>Lists:</strong> Ordered, mutable collections. Perfect for storing sequences of items.</p>
+            <pre><code>fruits = ["apple", "banana", "orange"]
+fruits.append("grape")
+print(fruits[0])  # apple</code></pre>
+            
+            <p><strong>Dictionaries:</strong> Key-value pairs for structured data storage.</p>
+            <pre><code>student = {"name": "John", "age": 20, "grade": "A"}
+print(student["name"])  # John</code></pre>
+            
+            <p><strong>Tuples:</strong> Immutable sequences, ideal for fixed data.</p>
+            <p><strong>Sets:</strong> Unique elements collection, useful for removing duplicates.</p>
+            
+            <h4>Control Flow</h4>
+            <p><strong>Conditionals:</strong> Make decisions in your code</p>
+            <pre><code>score = 85
+if score >= 90:
+    grade = "A"
+elif score >= 80:
+    grade = "B"
+else:
+    grade = "C"</code></pre>
+            
+            <p><strong>Loops:</strong> Repeat operations efficiently</p>
+            <pre><code># For loop
+for i in range(5):
+    print(f"Count: {i}")
+
+# While loop
+count = 0
+while count < 3:
+    print("Hello")
+    count += 1</code></pre>
+            
+            <h4>Functions</h4>
+            <p>Organize code into reusable blocks with clear purposes.</p>
+            <pre><code>def calculate_area(length, width):
+    """Calculate rectangle area"""
+    return length * width
+
+area = calculate_area(5, 3)
+print(f"Area: {area}")  # Area: 15</code></pre>
+            
+            <h4>Object-Oriented Programming</h4>
+            <p>Create classes to model real-world entities and organize complex programs.</p>
+            <pre><code>class Student:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+    
+    def introduce(self):
+        return f"Hi, I'm {self.name}, {self.age} years old"
+
+student1 = Student("Alice", 20)
+print(student1.introduce())</code></pre>
+            
+            <h4>Essential Libraries</h4>
+            <p><strong>Built-in:</strong> math, random, datetime, os for common operations</p>
+            <p><strong>Popular:</strong> requests (web APIs), pandas (data analysis), matplotlib (plotting), numpy (numerical computing)</p>
+            
+            <h4>Best Practices</h4>
+            <ul>
+              <li>Use meaningful variable names (student_count, not sc)</li>
+              <li>Follow PEP 8 style guide for consistent formatting</li>
+              <li>Write docstrings for functions and classes</li>
+              <li>Handle exceptions with try-except blocks</li>
+              <li>Use virtual environments for project dependencies</li>
+            </ul>
+            
+            <p><strong>Next Steps:</strong> Practice with small projects like calculators, to-do lists, or simple games. Explore Python's vast ecosystem and find your area of interest - web development, data science, or automation.</p>
+          </div>
+        </article>
+
+        <article class="blog-post animate-slide-right">
+          <div class="blog-date">Aug 2025</div>
+          <h3>Mastering C Programming: A Comprehensive Guide for Engineering Students</h3>
+          <div class="blog-excerpt">
+            <p>C programming remains the cornerstone of computer science education. This guide explores fundamental concepts, best practices, and practical applications that every engineering student should master.</p>
+            <button class="read-more-btn" onclick="toggleArticle('article1')">Read More</button>
+          </div>
+          <div class="blog-content" id="article1" style="display: none;">
+            <h4>Why C Programming Matters</h4>
+            <p>C programming language, developed by Dennis Ritchie in 1972, continues to be relevant in modern software development. Its efficiency, portability, and close-to-hardware nature make it essential for system programming, embedded systems, and performance-critical applications.</p>
+            
+            <h4>Core Concepts Every Student Must Know</h4>
+            <p><strong>1. Memory Management:</strong> Understanding pointers, dynamic allocation, and memory leaks prevention is crucial. Always pair malloc() with free() to avoid memory leaks.</p>
+            
+            <p><strong>2. Data Structures:</strong> Arrays, linked lists, stacks, and queues form the foundation. Practice implementing these from scratch to understand memory layout and pointer manipulation.</p>
+            
+            <p><strong>3. Function Design:</strong> Write modular, reusable functions. Follow single responsibility principle - each function should perform one specific task.</p>
+            
+            <h4>Best Practices for Clean Code</h4>
+            <ul>
+              <li>Use meaningful variable names (studentCount instead of sc)</li>
+              <li>Comment complex algorithms and business logic</li>
+              <li>Validate input parameters in functions</li>
+              <li>Handle error conditions gracefully</li>
+              <li>Use const keyword for read-only parameters</li>
+            </ul>
+            
+            <p><strong>Conclusion:</strong> C programming builds strong foundational skills that translate to other languages. Practice regularly, write clean code, and always prioritize readability and maintainability.</p>
+          </div>
+        </article>
+
+        <article class="blog-post animate-slide-left">
+          <div class="blog-date">Aug 2025</div>
+          <h3>Deep Learning Fundamentals: From Neural Networks to Real-World Applications</h3>
+          <div class="blog-excerpt">
+            <p>Deep learning has revolutionized artificial intelligence. This comprehensive guide covers neural network fundamentals, key architectures, and practical implementation strategies for beginners and intermediate learners.</p>
+            <button class="read-more-btn" onclick="toggleArticle('article2')">Read More</button>
+          </div>
+          <div class="blog-content" id="article2" style="display: none;">
+            <h4>Understanding Neural Networks</h4>
+            <p>Neural networks are computational models inspired by biological neural systems. They consist of interconnected nodes (neurons) organized in layers that process information through weighted connections and activation functions.</p>
+            
+            <h4>Core Components Explained</h4>
+            <p><strong>1. Neurons and Layers:</strong> Input layer receives data, hidden layers process information, and output layer produces results. Each neuron applies weights, adds bias, and uses activation functions.</p>
+            
+            <p><strong>2. Activation Functions:</strong> ReLU (Rectified Linear Unit) is most common for hidden layers due to computational efficiency. Sigmoid and Tanh are used for specific scenarios. Softmax is ideal for multi-class classification output.</p>
+            
+            <p><strong>Future Outlook:</strong> Deep learning continues evolving with attention mechanisms, self-supervised learning, and neural architecture search. Stay updated with latest research and practical applications in your domain.</p>
+          </div>
+        </article>
+
+        <article class="blog-post animate-slide-right">
+          <div class="blog-date">Aug 2025</div>
+          <h3>AI/Machine Learning Tutorial: Building Your First Intelligent System</h3>
+          <div class="blog-excerpt">
+            <p>Step-by-step guide to understanding and implementing machine learning algorithms. Learn practical AI development from data preprocessing to model deployment.</p>
+            <button class="read-more-btn" onclick="toggleArticle('article3')">Read More</button>
+          </div>
+          <div class="blog-content" id="article3" style="display: none;">
+            <h4>Introduction to Machine Learning</h4>
+            <p>Machine Learning is a subset of artificial intelligence that enables computers to learn and make decisions from data without explicit programming. This tutorial covers essential concepts and practical implementation strategies.</p>
+            
+            <h4>Types of Machine Learning</h4>
+            <p><strong>Supervised Learning:</strong> Uses labeled data to train models. Examples include classification (email spam detection) and regression (price prediction).</p>
+            <p><strong>Unsupervised Learning:</strong> Finds patterns in unlabeled data. Clustering customers by behavior or dimensionality reduction for data visualization.</p>
+            <p><strong>Reinforcement Learning:</strong> Learns through interaction with environment. Used in game playing, robotics, and autonomous systems.</p>
+            
+            <p><strong>Next Steps:</strong> Practice with real datasets from Kaggle, experiment with different algorithms, and build end-to-end projects to solidify your understanding.</p>
+          </div>
+        </article>
+         
+        <article class="blog-post animate-slide-left">
+          <div class="blog-date">Aug 2025</div>
+          <h3>Software Development Best Practices: Writing Maintainable and Scalable Code</h3>
+          <div class="blog-excerpt">
+            <p>Essential practices for professional software development. Learn coding standards, design patterns, testing strategies, and collaboration techniques used in industry.</p>
+            <button class="read-more-btn" onclick="toggleArticle('article5')">Read More</button>
+          </div>
+          <div class="blog-content" id="article5" style="display: none;">
+            <h4>Clean Code Principles</h4>
+            <p>Clean code is readable, maintainable, and self-documenting. It reduces technical debt and improves team productivity.</p>
+            
+            <h4>Naming Conventions</h4>
+            <p><strong>Meaningful Names:</strong> Use descriptive variable and function names. Prefer 'calculateTotalPrice()' over 'calc()' or 'process()'.</p>
+            <p><strong>Consistency:</strong> Follow established naming patterns throughout the project. Use camelCase or snake_case consistently.</p>
+            
+            <h4>Function Design Best Practices</h4>
+            <p><strong>Single Responsibility:</strong> Each function should do one thing well. Keep functions under 20-30 lines when possible.</p>
+            
+            <p><strong>Continuous Improvement:</strong> Regularly refactor code, update dependencies, and adopt new best practices. Software development is an evolving field requiring continuous learning.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Teaching Section -->
+    <section id="teaching" class="animate-on-scroll">
+      <h2>Teaching</h2>
+      <p>
+        I have taught at multiple institutes including ASM NEXTGEN, PCET NMIET, Sinhgad Institute, PRES and D.Y. Patil College.<br>
+        My areas include C, Java, and AI.
+      </p>
+      <div class="material-card animate-scale">
+        <center><h4> Savitribai Phule Pune University (SPPU)</h4>
+        <h4> First Year of Engineering (2024 Pattern)</h4>
+        <h4> Course Code: ESC-105-COM </h4>
+        <h4> Course Name:Fundamentals of Programming Languages </h4> </center>
+        
+        <div class="tabs-container">
+          <div class="tabs-nav">
+            <button class="tab-btn active" data-tab="overview">Overview</button>
+            <button class="tab-btn" data-tab="notes">Notes</button>
+            <button class="tab-btn" data-tab="resources">Resources</button>
+          </div>
+          
+          <div class="tab-content active" id="overview">
+            <h4>Course Information</h4>
+            <p><strong>Syllabus:</strong> <a href="FPL_Syllabus.pdf" target="_blank">Download Syllabus</a></p>
+            <button onclick="window.location.href='all_notes.zip'" style="background:#007bff;color:#fff;border:none;padding:10px 20px;border-radius:6px;cursor:pointer;margin:16px 0;">📦 Download All Notes (ZIP)</button>
+            <div class="unit-card">
+              <div class="unit-title">Course Objectives</div>
+              <p>Learn fundamentals of programming using C language, problem-solving techniques, and software development basics.</p>
+            </div>
+          </div>
+          
+          <div class="tab-content" id="notes">
+            <h4>Unit-wise Notes</h4>
+            <div class="unit-card">
+              <div class="unit-title">Unit 1 - Introduction to Programming</div>
+              <p>Basic concepts, algorithms, flowcharts, and introduction to C programming.</p>
+              <div class="unit-actions">
+                <button class="unit-btn download-btn" onclick="window.open('FPL_Unit1_Notes.pdf')">📄 Download</button>
+                <button class="unit-btn preview-btn" onclick="previewPDF('FPL_Unit1_Notes.pdf')">👁️ Preview</button>
+              </div>
+            </div>
+            <div class="unit-card">
+              <div class="unit-title">Unit 2 - Data Types & Operators</div>
+              <p>Variables, constants, data types, operators, and expressions in C.</p>
+              <div class="unit-actions">
+                <button class="unit-btn download-btn" onclick="window.open('FPL_Unit2_Notes.pdf')">📄 Download</button>
+                <button class="unit-btn preview-btn" onclick="previewPDF('FPL_Unit2_Notes.pdf')">👁️ Preview</button>
+              </div>
+            </div>
+            <div class="unit-card">
+              <div class="unit-title">Unit 3 - Control Structures</div>
+              <p>Decision making, loops, and control flow statements.</p>
+              <div class="unit-actions">
+                <button class="unit-btn download-btn" onclick="window.open('FPL_Unit3_Notes.pdf')">📄 Download</button>
+                <button class="unit-btn preview-btn" onclick="previewPDF('FPL_Unit3_Notes.pdf')">👁️ Preview</button>
+              </div>
+            </div>
+            <div class="unit-card">
+              <div class="unit-title">Unit 4 - Arrays & Strings</div>
+              <p>Array operations, string handling, and multi-dimensional arrays.</p>
+              <div class="unit-actions">
+                <button class="unit-btn download-btn" onclick="window.open('FPL_Unit4_Notes.pdf')">📄 Download</button>
+                <button class="unit-btn preview-btn" onclick="previewPDF('FPL_Unit4_Notes.pdf')">👁️ Preview</button>
+              </div>
+            </div>
+            <div class="unit-card">
+              <div class="unit-title">Unit 5 - Functions & Pointers</div>
+              <p>Function definition, recursion, pointers, and memory management.</p>
+              <div class="unit-actions">
+                <button class="unit-btn download-btn" onclick="window.open('FPL_Unit5_Notes.pdf')">📄 Download</button>
+                <button class="unit-btn preview-btn" onclick="previewPDF('FPL_Unit5_Notes.pdf')">👁️ Preview</button>
+              </div>
+            </div>
+          </div>
+          
+          <div class="tab-content" id="resources">
+            <h4>Additional Resources</h4>
+            <div class="unit-card">
+              <div class="unit-title">📚 Recommended Books</div>
+              <p><a href="https://aiict.edu.bd/wp-content/uploads/2022/09/ansi-c-balaguruswamy-c-language-PDFDrive.com-.pdf" target="_blank">C Programming by Balaguruswamy</a></p>
+            </div>
+            <div class="unit-card">
+              <div class="unit-title">🎥 Video Lectures</div>
+              <p>NPTEL - Problem Solving Through Programming In C</p>
+              <div class="youtube-embed"
+                   data-video-id="-wv-OERJK3M"
+                   data-start="2"
+                   data-title="NPTEL - Problem Solving Through Programming In C"
+                   data-watch-url="https://www.youtube.com/watch?v=-wv-OERJK3M&t=2s"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="material-card animate-scale">
+        <center><h4> Savitribai Phule Pune University (SPPU)</h4>
+        <h4> First Year of Engineering (2024 Pattern)</h4>
+        <h4> Course Code: PCC-151-ITT </h4>
+        <h4> Course Name: Programming and Problem Solving </h4> </center>
+        
+        <div class="tabs-container">
+          <div class="tabs-nav">
+            <button class="tab-btn active" data-tab="overview2">Overview</button>
+            <button class="tab-btn" data-tab="notes2">Notes</button>
+            <button class="tab-btn" data-tab="resources2">Resources</button>
+          </div>
+          
+          <div class="tab-content active" id="overview2">
+            <h4>Course Information</h4>
+            <p><strong>Syllabus:</strong> <a href="PPS_Syllabus.pdf.pdf" target="_blank">Download Syllabus</a></p>
+            <button onclick="window.location.href='pps_notes.zip'" style="background:#007bff;color:#fff;border:none;padding:10px 20px;border-radius:6px;cursor:pointer;margin:16px 0;">📦 Download All Notes (ZIP)</button>
+            <div class="unit-card">
+              <div class="unit-title">Course Objectives</div>
+              <p>Learn programming fundamentals using Python, problem-solving methodologies, and computational thinking skills.</p>
+            </div>
+          </div>
+          
+          <div class="tab-content" id="notes2">
+            <h4>Unit-wise Notes</h4>
+            <div class="unit-card">
+              <div class="unit-title">Unit 1 - Problem Solving, Programming and Python Programming</div>
+              <p>Problem analysis, algorithm design, flowcharts, pseudocode, and Python programming fundamentals.</p>
+              <div class="unit-actions">
+                <button class="unit-btn download-btn" onclick="window.open('PPS_Unit1_Notes.pdf')">📄 Download</button>
+                <button class="unit-btn preview-btn" onclick="previewPDF('PPS_Unit1_Notes.pdf')">👁️ Preview</button>
+              </div>
+            </div>
+            <div class="unit-card">
+              <div class="unit-title">Unit 2 - Advance Data Types and Decision Control Statements</div>
+              <p>Advanced data types, conditional statements, and decision-making structures in Python.</p>
+              <div class="unit-actions">
+                <button class="unit-btn download-btn" onclick="window.open('PPS_Unit2_Notes.pdf')">📄 Download</button>
+                <button class="unit-btn preview-btn" onclick="previewPDF('PPS_Unit2_Notes.pdf')">👁️ Preview</button>
+              </div>
+            </div>
+            <div class="unit-card">
+              <div class="unit-title">Unit 3 - Functions and Strings</div>
+              <p>Function definition, parameters, scope, recursion, and string manipulation techniques.</p>
+              <div class="unit-actions">
+                <button class="unit-btn download-btn" onclick="window.open('PPS_Unit3_Notes.pdf')">📄 Download</button>
+                <button class="unit-btn preview-btn" onclick="previewPDF('PPS_Unit3_Notes.pdf')">👁️ Preview</button>
+              </div>
+            </div>
+            <div class="unit-card">
+              <div class="unit-title">Unit 4 - File Handling and Dictionaries</div>
+              <p>File operations, reading/writing data, dictionary operations, and data management.</p>
+              <div class="unit-actions">
+                <button class="unit-btn download-btn" onclick="window.open('PPS_Unit4_Notes.pdf')">📄 Download</button>
+                <button class="unit-btn preview-btn" onclick="previewPDF('PPS_Unit4_Notes.pdf')">👁️ Preview</button>
+              </div>
+            </div>
+            <div class="unit-card">
+              <div class="unit-title">Unit 5 - Object Oriented Programming</div>
+              <p>Classes, objects, inheritance, polymorphism, and OOP principles in Python.</p>
+              <div class="unit-actions">
+                <button class="unit-btn download-btn" onclick="window.open('PPS_Unit5_Notes.pdf')">📄 Download</button>
+                <button class="unit-btn preview-btn" onclick="previewPDF('PPS_Unit5_Notes.pdf')">👁️ Preview</button>
+              </div>
+            </div>
+          </div>
+          
+          <div class="tab-content" id="resources2">
+            <h4>Additional Resources</h4>
+            <div class="unit-card">
+              <div class="unit-title">📚 Recommended Books</div>
+              <p><a href="https://automatetheboringstuff.com/" target="_blank">Automate the Boring Stuff with Python</a></p>
+              <p><a href="https://docs.python.org/3/tutorial/" target="_blank">Official Python Tutorial</a></p>
+            </div>
+            <div class="unit-card">
+              <div class="unit-title">🎥 Video Lectures</div>
+              <p>NPTEL - Programming, Data Structures and Algorithms using Python</p>
+              <div class="youtube-embed"
+                   data-video-id="YzHzbWFOY5U"
+                   data-title="NPTEL - Programming, Data Structures and Algorithms using Python"
+                   data-watch-url="https://www.youtube.com/watch?v=YzHzbWFOY5U"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Learning Tools Section -->
+    <section id="tools" class="animate-on-scroll">
+      <h2>🛠️ Interactive Learning Tools</h2>
+      
+      <div class="tools-grid">
+        <div class="tool-card">
+          <div class="tool-icon">💻</div>
+          <h3>Code Playground</h3>
+          <p>Live C/Python/Java/JavaScript editor with online compiler</p>
+          <button class="tool-btn" onclick="openTool('playground')">Launch Editor</button>
+        </div>
+        
+        <div class="tool-card">
+          <div class="tool-icon">🧠</div>
+          <h3>Programming Quiz</h3>
+          <p>Interactive quizzes with 25 questions on C programming and algorithms</p>
+          <button class="tool-btn" onclick="openTool('quiz')">Start Quiz</button>
+        </div>
+        
+        <div class="tool-card">
+          <div class="tool-icon">📊</div>
+          <h3>Algorithm Visualizer</h3>
+          <p>Visual animations for sorting, searching, graph algorithms with pseudocode</p>
+          <button class="tool-btn" onclick="openTool('visualizer')">Visualize</button>
+        </div>
+        
+        <div class="tool-card">
+          <div class="tool-icon">🔬</div>
+          <h3>Virtual Programming Lab</h3>
+          <p>20 interactive experiments: pointers, data structures, algorithms, and more</p>
+          <button class="tool-btn" onclick="openTool('lab')">Enter Lab</button>
+        </div>
+        
+        <div class="tool-card">
+          <div class="tool-icon">🤖</div>
+          <h3>Code Reviewer</h3>
+          <p>Rule-based code analysis with security and best practice suggestions</p>
+          <button class="tool-btn" onclick="openTool('reviewer')">Review Code</button>
+        </div>
+        
+        <div class="tool-card">
+          <div class="tool-icon">🏗️</div>
+          <h3>Data Structure Visualizer</h3>
+          <p>Interactive visualization of arrays, linked lists, stacks, queues, trees, and graphs</p>
+          <button class="tool-btn" onclick="openTool('dataStructures')">Launch Visualizer</button>
+        </div>
+        
+        <div class="tool-card">
+          <div class="tool-icon">👨🏫</div>
+          <h3>Ask Your python Professor</h3>
+          <p>AI-powered python programming assistant for instant help and explanations</p>
+          <button class="tool-btn" onclick="window.open('https://c-professor-ai.onrender.com/', '_blank')">Launch AI Agent</button>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section id="contact" class="animate-on-scroll">
+      <h2>Contact Me</h2>
+      <p>Email: yogeshshepal.nextgen@asmedu.org | yogeshshepal@gmail.com</p>
+      <p><a href="https://www.asmnext.edu.in/" target="_blank">ASM NEXTGEN Technical Campus</a></p>
+      <div class="social-links" aria-label="Social media links">
+        <a class="social-link linkedin" href="https://www.linkedin.com/in/dr-yogesh-shepal-aa0a493a6" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+          <span class="social-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" role="img" focusable="false">
+              <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.34V8.98h3.42v1.57h.05c.47-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.29zM5.32 7.41a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.1 20.45H3.54V8.98H7.1v11.47z"/>
+            </svg>
+          </span>
+          <span>LinkedIn</span>
+        </a>
+        <a class="social-link facebook" href="https://www.facebook.com/shepalyogesh" target="_blank" rel="noopener noreferrer" aria-label="Facebook profile">
+          <span class="social-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" role="img" focusable="false">
+              <path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.84c0-2.52 1.49-3.91 3.78-3.91 1.1 0 2.24.2 2.24.2V8.6h-1.26c-1.24 0-1.63.78-1.63 1.56v1.89h2.78l-.44 2.91h-2.34V22c4.78-.76 8.43-4.92 8.43-9.94z"/>
+            </svg>
+          </span>
+          <span>Facebook</span>
+        </a>
+        <a class="social-link instagram" href="https://www.instagram.com/dr.yogeshshepal?igsh=MXJ5OXNqdWw2aGJtaQ==" target="_blank" rel="noopener noreferrer" aria-label="Instagram profile">
+          <span class="social-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" role="img" focusable="false">
+              <path d="M7.75 2h8.5A5.76 5.76 0 0 1 22 7.75v8.5A5.76 5.76 0 0 1 16.25 22h-8.5A5.76 5.76 0 0 1 2 16.25v-8.5A5.76 5.76 0 0 1 7.75 2zm0 2A3.75 3.75 0 0 0 4 7.75v8.5A3.75 3.75 0 0 0 7.75 20h8.5A3.75 3.75 0 0 0 20 16.25v-8.5A3.75 3.75 0 0 0 16.25 4h-8.5zM12 7.02a4.98 4.98 0 1 1 0 9.96 4.98 4.98 0 0 1 0-9.96zm0 2A2.98 2.98 0 1 0 12 15a2.98 2.98 0 0 0 0-5.96zm5.25-2.27a1.16 1.16 0 1 1 0 2.32 1.16 1.16 0 0 1 0-2.32z"/>
+            </svg>
+          </span>
+          <span>Instagram</span>
+        </a>
+      </div>
+    </section>
+    
+    <!-- Tool Modals -->
+    <div id="toolModal" class="tool-modal" style="display: none;">
+      <div class="tool-modal-content">
+        <span class="tool-close" onclick="closeTool()">&times;</span>
+        <div id="toolContent"></div>
+      </div>
+    </div>
+    
+    <!-- PDF Preview Modal -->
+    <div id="pdfModal" style="display:none;position:fixed;top:0;left:0;width:100vw;height:100vh;background:rgba(0,0,0,0.7);z-index:999;">
+      <div style="position:relative;width:90vw;height:90vh;margin:5vh auto;background:#fff;border-radius:8px;">
+        <button onclick="closePDF()" style="position:absolute;top:10px;right:20px;font-size:2rem;">&times;</button>
+        <iframe id="pdfFrame" src="" style="width:100%;height:100%;border:none;"></iframe>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      © 2025 Developed by Dr. Yogesh Shepal
+    </footer>
+  </div>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
